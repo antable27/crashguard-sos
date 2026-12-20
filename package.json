@@ -1,0 +1,17 @@
+{
+  "name": "crashguard-sos",
+  "version": "1.0.0",
+  "description": "Multi-Parameter Crash Detection & Emergency SOS Mobile App",
+  "private": true,
+  "scripts": {
+    "cap:setup": "npx cap add android && node scripts/patch-android-manifest.js && npx cap sync android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/android": "6.1.2",
+    "@capacitor/cli": "6.1.2"
+  }
+}

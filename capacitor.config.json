@@ -1,0 +1,8 @@
+{
+  "appId": "com.crashguard.sos",
+  "appName": "CrashGuard SOS",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
